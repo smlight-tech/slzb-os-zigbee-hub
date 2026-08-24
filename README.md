@@ -14,8 +14,9 @@ The disadvantage of this solution is the limited CPU power of the SLZB-06 contro
 Also, the support for the functionality of ZigBee devices is limited (will be expanded over time)
 
 # **Zigbee chip update warning**
-Currently, Zigbee Hub does not support restoring a backup of your Zigbee network after a Zigbee chip firmware update!<br>
-This means that after updating the Zigbee chip firmware, you will have to **re-pair all your Zigbee devices!**
+Please backup your Zigbee network before updating the radio module! Otherwise you will lose your Zigbee network.<br>
+You can make a backup on the "Zigbee Hub" -> "Backup and Restore" page.<br>
+Currently, backup is only supported for CC26XX radio modules.
 
 # What is currently supported?
 ## Power config cluster (0x0001)
