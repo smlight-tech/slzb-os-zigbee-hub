@@ -80,3 +80,7 @@ This cluster binds automatically.
 - Move to color temperature command (changing the color temperature of the lamp)
 
 This cluster binds automatically.
+
+# My device uses non-standard clusters
+For devices that use non-standard clusters, special converters are used.<br>
+Please check this manual https://smlight.tech/support/manuals/books/slzb-os/page/berry-zcn-system-manual
